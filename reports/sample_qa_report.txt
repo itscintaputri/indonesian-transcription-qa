@@ -1,0 +1,18 @@
+INDONESIAN TRANSCRIPTION — QA REPORT
+==========================================
+File: samples/raw_transcript.txt
+Word count: 25
+Estimated sentences: 3
+
+REVIEW FLAGS
+------------------------------------------
+• Possible filler 'Um' on line 1.
+• Possible filler 'eh' on line 2.
+• Possible filler 'uh' on line 4.
+• Possible repeated word 'saya' on line 3.
+• Final punctuation: missing or needs review.
+
+IMPORTANT
+These are automated review prompts, not proof of transcription errors.
+Listen to the source audio and preserve the speaker's intended meaning.
+This tool does not perform speech recognition or calculate WER.

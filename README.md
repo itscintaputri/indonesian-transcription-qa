@@ -85,6 +85,8 @@ indonesian-transcription-qa/
 ├── samples/
 │   ├── raw_transcript.txt
 │   └── clean_transcript.txt
+├── reports/
+│   └── sample_qa_report.txt
 ├── src/
 │   ├── __init__.py
 │   └── transcript_qa.py
